@@ -2,7 +2,10 @@
 
 Detecting potholes in road images and classifying them by severity (**major**, **medium**, **minor**) with the lightweight **YOLOv12n** model from Ultralytics.
 
-This is the code behind the paper **"Real-Time Pothole Detection Across Diverse Road Conditions Using Attention-Enhanced YOLOv12"**, published at the 2025 20th International Conference on Emerging Technologies (IEEE ICET 2025).
+This repository contains **my original experiment** for the paper **"Real-Time Pothole Detection Across Diverse Road Conditions Using Attention-Enhanced YOLOv12"**, published at the 2025 20th International Conference on Emerging Technologies (IEEE ICET 2025).
+
+> **Note:** this notebook is my early version of the work. After it, the co-authors refined the experiments further, so the published paper's results and setup differ from the numbers shown here. **The paper's results are the final ones.**
+
 📄 Paper on IEEE Xplore: https://ieeexplore.ieee.org/document/11321439 · DOI: [10.1109/ICET66147.2025.11321439](https://doi.org/10.1109/ICET66147.2025.11321439)
 
 ## Overview
@@ -43,6 +46,12 @@ This is the code behind the paper **"Real-Time Pothole Detection Across Diverse 
 </p>
 
 **Takeaways.** The light "n" model trains in minutes and runs in real time. Its accuracy is held back by a small, imbalanced dataset, and the medium class is the weakest. Next steps include more data and augmentation for the under-represented class, per-class confidence thresholds, larger input sizes for small potholes, and testing on edge hardware.
+
+## Limitations of this version
+
+- Small, imbalanced dataset (717 images), so the per-class results vary a lot.
+- The class-name mapping (major / medium / minor) has not been re-verified against the original annotations in this version, so treat per-class labels with care.
+- No edge-device benchmarking in this notebook.
 
 ## Run it
 
